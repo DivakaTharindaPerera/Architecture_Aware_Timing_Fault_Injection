@@ -1,0 +1,4 @@
+try to test SPI and I2C
+try to plot the graphs (like error rates)
+use binary to print the serial println
+come up with a user scenario for the presentation (like hacking an automatic door lock)

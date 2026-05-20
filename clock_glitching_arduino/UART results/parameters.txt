@@ -1,0 +1,8 @@
+Amplitude: 5v
+Phase: 0
+Duty: 50%
+Offset: 0
+waveform: square
+
+maximum possible glitch clock frequency without unexpected behaviors in UART serial communication: 16.409,110,402,0 MHz
+minimum possible glitch clock frequency without unexpected behaviors in UART serial communication: 15.692,456,823,0 MHz
